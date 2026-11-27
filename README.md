@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prem Kumar | Personal Portfolio
 
 A responsive personal portfolio introducing Prem Kumar, an aspiring web developer. The page presents a professional summary, technical skills, projects, education, certifications, hobbies, and contact information.
@@ -20,3 +21,7 @@ The portfolio looks for an image named `profile.jpg` in the same folder as `inde
 ## Customize
 
 Edit `index.html` to update the profile, contact details, skills, project descriptions, education, certifications, or hobbies.
+=======
+# Portfolio1
+It is my Portfolio.
+>>>>>>> 67ef3b5e653af5cb4fb9768197846193f47e0014
